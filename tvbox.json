@@ -5,7 +5,7 @@
  // "spider": "https://v6.gh-proxy.org/https://github.com/victor1616888/TVBOX-Q/blob/master/jar/fan.txt",
 //"spider": "https://v6.gh-proxy.org/https://github.com/victor1616888/TVBOX-Q/blob/master/xiaosa/spider.jar",
   "warningText": "自用接口，完全免费使用，请勿传播！",
-
+"wallpaper": "https://api.xsot.cn/bing?jump=true",//1. https://bz.w3h5.com/img/uhd    2. http://api.btstu.cn/sjbz/?lx=fengjing  3.https://bz.w3h5.com/img/rand 4、https://api.bimg.cc/random  5、https://yunapi.cn/api/bysjbz   6、https://wallpaper.csun.site   7、https://api.horatio.cn/tool/bing.php
   "lives": [
     {
       "name": "老友Q直播",
@@ -105,6 +105,17 @@
       "logo": "https://logo.wyfc.qzz.io/{name}.png",
       "url": "https://gh-proxy.org/https://github.com/jia070310/lemonTV/blob/main/iptv-fe.m3u"
     }, 
+
+ {
+      "name": "18+直播",
+      "playerType": 1,
+      "type": 0,
+      "epg":"http://epg.cdn.loc.cc/?ch={name}&date={date}",
+      "logo": "https://logo.wyfc.qzz.io/{name}.png",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ge6bu6/1/main/1.txt"
+    }, 
+
+
     {
       "name": "广西联通",
       "playerType": 1,
@@ -118,6 +129,25 @@
      "sites": [
     {"key": "豆瓣","name": "豆瓣 • 首页","type": 3,"api": "csp_Douban","searchable": 0},
     {"key": "配置中心","name": "配置 • 中心","type": 3,"api": "csp_Config","searchable": 0,"changeable": 0,"indexs": 0,"style": {"type": "rect","ratio": 1.618}},
+
+ {
+            "key": "至臻",
+            "name": "至臻 • 4K",
+            "type": 3,
+            "api": "csp_PanWebShare",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "changeable": 1,
+            "ext": {
+                "site": [
+                    "https://mihdr.top",
+                    "https://www.miqk.cc",
+                    "https://www.mihdr.top"
+                ]
+            },
+            "timeout": 60
+        },
   {
 "key": "玩偶",
 "name": "玩偶 • 4K",
@@ -137,24 +167,8 @@
 },
 "timeout": 60
 },
- {
-            "key": "至臻",
-            "name": "至臻 • 4K",
-            "type": 3,
-            "api": "csp_PanWebShare",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 1,
-            "changeable": 1,
-            "ext": {
-                "site": [
-                    "https://mihdr.top",
-                    "https://www.miqk.cc",
-                    "https://www.mihdr.top"
-                ]
-            },
-            "timeout": 60
-        },
+
+{"key": "七味","name": "七味 • 4K","type": 3,"api": "csp_Qiwei","searchable": 1,"quickSearch": 1,"filterable": 1,"ext": {"site": ["https://www.pkmp4.xyz","www.pcmp4.com","www.qwnull.com","www.qnnull.com","www.qnhot.com","www.qnmp4.com","www.pkmp4.xyz"]},"timeout": 60},
 {
 "key": "快映",
 "name": "快映 • 4K",
