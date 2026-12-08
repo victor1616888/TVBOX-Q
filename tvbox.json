@@ -105,17 +105,6 @@
       "logo": "https://logo.wyfc.qzz.io/{name}.png",
       "url": "https://gh-proxy.org/https://github.com/jia070310/lemonTV/blob/main/iptv-fe.m3u"
     }, 
-
- {
-      "name": "18+直播",
-      "playerType": 1,
-      "type": 0,
-      "epg":"http://epg.cdn.loc.cc/?ch={name}&date={date}",
-      "logo": "https://logo.wyfc.qzz.io/{name}.png",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/ge6bu6/1/main/1.txt"
-    }, 
-
-
     {
       "name": "广西联通",
       "playerType": 1,
